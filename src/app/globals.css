@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme static {
+  --color-primetech-black: #000000;
+  --color-primetech-off-white: #fafafa;
+  --color-primetech-green-primary: #15ff9e;
+  --color-primetech-green-secondary: #01d379;
+  --color-primetech-red-primary: #ec3b3b;
+  --color-primetech-red-secondary: #cc0d23;
+}
+
+@theme inline {
+  --color-background: var(--color-primetech-off-white);
+  --color-foreground: var(--color-primetech-black);
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: system-ui, sans-serif;
+}

@@ -8,7 +8,7 @@ O roadmap deve permanecer simples e ser atualizado conforme o projeto evoluir.
 
 ## Fase 0 — Bootstrap do projeto
 
-**Status:** em andamento.
+**Status:** concluída.
 
 Objetivo:
 
@@ -264,7 +264,7 @@ A regra permanece:
 ## Estado atual resumido
 
 ```text
-[EM ANDAMENTO] Fase 0 — Bootstrap
+[CONCLUÍDA]    Fase 0 — Bootstrap
 [PRÓXIMA]      Fase 1 — Página "Em breve"
 [FUTURA]       Fase 2 — Landing page
 [FUTURA]       Fase 3 — Leads

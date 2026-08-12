@@ -1,91 +1,112 @@
 # Primetech
 
-Site institucional da **Primetech**, empresa de soluções em energia fotovoltaica.
-
-Este repositório será a base técnica para a presença digital da empresa, começando por uma página inicial simples e evoluindo gradualmente para uma landing page completa e futuras funcionalidades de negócio.
+Aplicação institucional da **Primetech**, empresa de soluções em energia fotovoltaica.
 
 ## Status atual
 
-**Fase:** início do projeto / bootstrap.
+**Fase 0 — Bootstrap do projeto: concluída.**
 
-Primeiro objetivo:
+A aplicação possui a fundação técnica, visual e de deploy. A página inicial ainda é apenas um placeholder técnico; a próxima etapa é a página temporária “Em breve”.
 
-- apresentar a marca Primetech;
-- exibir uma mensagem inicial de lançamento;
-- apresentar brevemente a empresa;
-- disponibilizar CTA para WhatsApp;
-- garantir responsividade e identidade visual básica;
-- publicar o domínio `primetech.com.br`.
+Banco de dados, autenticação, dashboard e integrações de negócio não fazem parte do estágio atual.
 
-A aplicação ainda não possui banco de dados, autenticação, dashboard ou integrações de negócio.
+## Stack
 
-## Stack definida
+- Next.js 16 com App Router;
+- React 19;
+- TypeScript;
+- Tailwind CSS 4;
+- Cloudflare Workers via OpenNext;
+- GitHub Actions.
 
-- **TypeScript**
-- **React**
-- **Next.js**
-- **Tailwind CSS**
-- **Cloudflare Workers** para hospedagem
-- **GitHub** para versionamento e fluxo de desenvolvimento
+## Requisitos
 
-Tecnologias como PostgreSQL, Supabase, Drizzle, autenticação, storage e serviços de e-mail serão adicionadas somente quando houver necessidade funcional.
+- Node.js 24 LTS;
+- npm.
 
-## Arquitetura
+O arquivo `.nvmrc` define a versão de Node.js utilizada pelo projeto.
 
-O projeto seguirá a abordagem de **monólito modular full-stack**.
+## Instalação e execução local
 
-A prioridade é manter uma única aplicação simples de desenvolver e operar, mas com separação clara de responsabilidades para permitir crescimento sem transformar o código em um monólito desorganizado.
-
-Princípios iniciais:
-
-- simplicidade antes de abstrações;
-- organização por domínio conforme funcionalidades surgirem;
-- regras de negócio fora de componentes de UI;
-- acesso a dados realizado no servidor;
-- evitar dependências e infraestrutura antes da necessidade;
-- permitir futura extração de serviços sem exigir reescrita da aplicação.
-
-## Evolução prevista
-
-```text
-Página inicial
-      ↓
-Landing page completa
-      ↓
-Formulários e leads
-      ↓
-Banco de dados
-      ↓
-Área autenticada
-      ↓
-Dashboard
-      ↓
-Integrações e novas funcionalidades
+```bash
+nvm use
+npm ci
+npm run dev
 ```
 
-A evolução deve acontecer de forma incremental, mantendo o mesmo projeto enquanto isso continuar sendo tecnicamente adequado.
+A aplicação ficará disponível em `http://localhost:3000`.
+
+## Scripts
+
+| Script                 | Finalidade                                             |
+| ---------------------- | ------------------------------------------------------ |
+| `npm run dev`          | Inicia o ambiente local do Next.js                     |
+| `npm run build`        | Gera o build de produção                               |
+| `npm run start`        | Executa localmente o build do Next.js                  |
+| `npm run typecheck`    | Gera os tipos de rota e valida o TypeScript            |
+| `npm run lint`         | Executa o ESLint                                       |
+| `npm run format`       | Formata os arquivos com Prettier                       |
+| `npm run format:check` | Verifica a formatação sem alterar arquivos             |
+| `npm run preview`      | Gera e executa o bundle no runtime local da Cloudflare |
+| `npm run deploy`       | Gera e publica o Worker na Cloudflare                  |
+| `npm run cf-typegen`   | Atualiza os tipos gerados pelo Wrangler                |
+
+## Estrutura
+
+```text
+src/
+├── app/              # rotas, layouts, metadata e composição
+├── components/       # componentes específicos da interface
+└── shared/
+    ├── config/       # configurações compartilhadas
+    └── ui/           # componentes reutilizáveis de UI
+
+public/               # arquivos estáticos
+.github/workflows/    # integração contínua
+```
+
+Módulos de negócio devem ser criados somente quando funcionalidades reais exigirem.
+
+## Qualidade e CI
+
+A pipeline valida uma instalação limpa seguida de:
+
+```text
+typecheck
+   ↓
+lint
+   ↓
+build
+```
+
+Antes de enviar alterações, execute:
+
+```bash
+npm run format:check
+npm run typecheck
+npm run lint
+npm run build
+```
+
+## Cloudflare Workers
+
+O projeto está preparado para Cloudflare Workers com `@opennextjs/cloudflare` e Wrangler.
+
+Para testar no runtime local da Cloudflare:
+
+```bash
+npm run preview
+```
+
+O deploy real ainda exige autenticação, seleção da conta e configuração externa do projeto na Cloudflare. O domínio `primetech.com.br` será conectado em uma fase posterior.
 
 ## Documentação
 
-A documentação será mantida de forma curta e objetiva.
-
-Arquivos previstos:
-
-- `AGENTS.md` — instruções para agentes de IA que trabalham no repositório;
-- `docs/CONTEXT.md` — contexto da Primetech, produto e objetivos;
-- `docs/ARCHITECTURE.md` — decisões e regras arquiteturais;
-- `docs/DESIGN.md` — identidade visual e princípios de UI/UX;
+- `AGENTS.md` — regras para agentes de IA;
+- `docs/CONTEXT.md` — produto e contexto de negócio;
+- `docs/ARCHITECTURE.md` — decisões técnicas;
+- `docs/DESIGN.md` — identidade visual e princípios de interface;
 - `docs/ROADMAP.md` — fases e evolução planejada.
-
-O `README.md` deve permanecer como uma visão geral do projeto, evitando duplicar detalhes mantidos nesses documentos.
-
-## Domínio
-
-Domínio principal:
-
-`https://primetech.com.br`
-
-O domínio já existe e será conectado à aplicação quando a primeira versão estiver pronta para publicação.
 
 ---
 
