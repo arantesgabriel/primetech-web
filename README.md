@@ -4,9 +4,9 @@ Aplicação institucional da **Primetech**, empresa de soluções em energia fot
 
 ## Status atual
 
-**Fase 0 — Bootstrap do projeto: concluída.**
+**Fase 1 — Página temporária “Em breve”: em validação final.**
 
-A aplicação possui a fundação técnica, visual e de deploy. A página inicial ainda é apenas um placeholder técnico; a próxima etapa é a página temporária “Em breve”.
+A aplicação possui a fundação técnica, visual e de deploy. A página temporária está implementada e passa pela última validação técnica antes da publicação.
 
 Banco de dados, autenticação, dashboard e integrações de negócio não fazem parte do estágio atual.
 
