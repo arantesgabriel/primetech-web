@@ -216,7 +216,7 @@ Cloudflare
    ↓
 Next.js
    ↓
-primetech.com.br
+primetechfotovoltaica.com.br
 ```
 
 O domínio continuará registrado no provedor atual, enquanto a aplicação será publicada na infraestrutura definida para o projeto.
@@ -262,3 +262,19 @@ Use também:
 - `docs/ROADMAP.md` — evolução planejada.
 
 Quando uma decisão arquitetural importante mudar, este documento deve ser atualizado.
+
+## 15. Landing page e solicitação de análise
+
+A composição e o conteúdo institucional permanecem em Server Components. Um contexto React mantém as escolhas da jornada (segmento, CEP, conta mensal e consumo opcional) e o resultado atual. Mudanças nos inputs invalidam o resultado anterior. Seletores, galeria, navegação mobile, vídeo e preparação da mensagem são Client Components. Movimento usa CSS, IntersectionObserver e requestAnimationFrame, sem dependência adicional.
+
+A solicitação é preparada no navegador, com nome e WhatsApp obrigatórios, e encaminhada ao WhatsApp existente após a revisão do visitante. Não há endpoint de captação ou persistência nem confirmação de recebimento. Uma futura captação no servidor deverá validar os dados na fronteira de entrada.
+
+O vídeo vertical é configurado em `src/shared/config/ceo-story.ts`. A configuração permanece nula até haver mídia e identificação aprovadas; a página mostra uma reserva explícita. A reprodução só começa por ação do visitante.
+
+## 16. Simulador Prime
+
+`src/modules/solar-simulator/domain` concentra tipos, validação, premissas substituíveis e cálculo puro dos cenários. Não depende de React. A interface usa estados TypeScript para perguntas, cálculo, resultado e passagem ao contato; não há XState, endpoint ou persistência.
+
+As projeções representam redução bruta da conta em valores de hoje, com degradação da geração. Premissas e exclusões estão documentadas no cálculo e expostas ao visitante. CEP não determina dados técnicos no MVP. Integrações futuras devem substituir as hipóteses por dados verificados atrás da fronteira do domínio.
+
+O gráfico usa SVG próprio, com consulta por hover/toque e setas do teclado no próprio gráfico, resumo textual e animações desativadas com reduced motion. Testes de domínio usam o runner nativo do Node 24 (`npm test`); não foi adicionada biblioteca.

@@ -4,9 +4,9 @@ Aplicação institucional da **Primetech**, empresa de soluções em energia fot
 
 ## Status atual
 
-**Fase 1 — Página temporária “Em breve”: em validação final.**
+**Fase 2 — Landing page institucional: implementada; publicação pendente.**
 
-A aplicação possui a fundação técnica, visual e de deploy. A página temporária está implementada e passa pela última validação técnica antes da publicação.
+Landing page responsiva com apresentação consultiva, segmentos, processo, FAQ e solicitação de análise encaminhada ao WhatsApp.
 
 Banco de dados, autenticação, dashboard e integrações de negócio não fazem parte do estágio atual.
 
@@ -98,7 +98,7 @@ Para testar no runtime local da Cloudflare:
 npm run preview
 ```
 
-O deploy real ainda exige autenticação, seleção da conta e configuração externa do projeto na Cloudflare. O domínio `primetech.com.br` será conectado em uma fase posterior.
+O deploy real ainda exige autenticação, seleção da conta e configuração externa do projeto na Cloudflare. O domínio `primetechfotovoltaica.com.br` será conectado em uma fase posterior.
 
 ## Documentação
 

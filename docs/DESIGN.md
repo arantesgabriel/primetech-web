@@ -590,22 +590,16 @@ Quando uma tarefa exigir um padrão ainda não definido, prefira reutilizar o qu
 
 Se a mudança representar uma nova decisão visual relevante, ela deve ser validada antes de se tornar um novo padrão.
 
-## 13. Estado atual
+## 13. Implementação da landing page
 
-A primeira versão do site será simples e não precisa implementar todo o sistema visual futuro.
-
-O objetivo inicial é entregar uma experiência coerente contendo:
-
-- logo;
-- mensagem de lançamento;
-- apresentação breve;
-- CTA para WhatsApp;
-- responsividade;
-- identidade básica da Primetech.
-
-Mesmo na versão inicial, toda a paleta pode ser utilizada caso isso contribua para uma composição coerente.
-
-A landing page completa será desenvolvida posteriormente seguindo os princípios deste documento e a direção visual oficialmente aprovada.
+- Fotografia em grandes molduras, composição editorial assimétrica e alternância entre preto e off-white. Solsars/Odama orienta a composição; CleanMax, BHVL e Sunscanner orientam movimento e interação, preservando a marca Primetech.
+- Manrope variável local, container de 1240px, grid de 12 colunas com gap de 24px e gutters de 20/32/48px, molduras de 12px e controles com área mínima de 44px. Verde lidera a conversão; vermelho destaca o residencial, verde destaca o rural.
+- Header preto e sticky no topo; ao rolar, permanece centralizado em uma ilha mais estreita: off-white sobre fundos escuros e verde ao cruzar a seção branca, com wordmark e navegação pretos e CTA escuro.
+- Hero com fotografia ilustrativa, headline preservada e seletor compacto. Segmentos em uma única galeria: faixas expansíveis no desktop e trilho horizontal com snap e setas no mobile. Hover antecipa; seleção persiste com texto e check.
+- Processo com introdução sticky no desktop e fluxo natural no mobile. História humana em composição editorial com reserva vertical 9:16, até 440px de largura, até receber o vídeo real do CEO.
+- Motion específico por seção: entrada de texto, acomodação da fotografia, respostas a hover/foco e progresso do processo. Conteúdo visível por padrão; reduced motion desativa deslocamentos e animações. Sem cursor customizado ou bloqueio de rolagem.
+- Explorador de tecnologia é educativo e sinaliza o controle arrastável. O hero prioriza “Simular minha economia”. O Simulador Prime apresenta uma pergunta por vez, intervalo de redução bruta e resultado compacto (Prime Impact Card) com gráfico antes do contato. Contexto nas colunas 1–4 e pergunta nas colunas 5–12 do simulador desktop; no mobile, apenas progresso e pergunta. Sem tela inicial ou revisão obrigatória. Prime Impact Card com faixa financeira dominante, curva do cenário cauteloso sem eixo Y e CTA interno. Horizontes de 5/10/20/25 anos, hover/toque e consulta textual por teclado, sem segundo slider temporal. O formulário também funciona sem escolhas anteriores e prepara uma mensagem revisável para envio no WhatsApp.
+- Fotografias identificadas como ilustrativas. Cases são omitidos enquanto não houver projetos autorizados; sem depoimentos, projetos, métricas ou retorno inventados.
 
 ## 14. Fonte de verdade
 

@@ -40,50 +40,17 @@ A experiência digital deve apoiar principalmente:
 
 ## 3. Fase atual
 
-**Fase atual: página inicial / presença digital mínima.**
+**Fase atual: landing page institucional completa, implementada no projeto.**
 
-O primeiro objetivo é publicar rapidamente `primetech.com.br` com uma página responsiva contendo, no mínimo:
+A página apresenta a proposta consultiva, uma exploração unificada dos segmentos, processo de atendimento, história humana, tecnologias, Simulador Prime e FAQ. A ação principal é simular a economia; o WhatsApp é a alternativa de contato.
 
-- logo da Primetech;
-- mensagem de lançamento ou “em breve”;
-- breve apresentação da empresa;
-- identidade visual básica;
-- CTA principal para WhatsApp.
+O simulador pergunta tipo de projeto (reutilizando a seleção anterior), CEP, conta mensal e consumo opcional. Entrega cenários ilustrativos de redução bruta da conta antes de pedir contato, com intervalos e projeções de 5, 10, 20 e 25 anos. As premissas ficam visíveis no resultado. Não consulta tarifa, distribuidora ou irradiação local e não calcula retorno líquido do investimento.
 
-Neste estágio, o site ainda não precisa de:
-
-- banco de dados;
-- autenticação;
-- dashboard;
-- CMS;
-- área administrativa;
-- APIs de negócio;
-- upload de arquivos;
-- filas;
-- cache distribuído.
-
-Esses recursos devem ser introduzidos somente quando surgirem requisitos reais.
+O formulário exige nome e WhatsApp. Prepara uma mensagem revisável com o contexto e, quando disponível, o resultado de 10 anos. O visitante confirma o envio no WhatsApp. O site não armazena dados nem confirma recebimento pela equipe. Vídeo/identificação do CEO e cases autorizados continuam pendentes.
 
 ## 4. Próxima evolução esperada
 
-A próxima grande etapa será a implementação da landing page institucional completa.
-
-Ela deverá priorizar princípios de **Revenue Centric Design (RCD)**, com foco em conversão, clareza e redução de objeções.
-
-Seções esperadas incluem:
-
-- hero com proposta de valor;
-- diferenciais da Primetech;
-- benefícios da energia solar;
-- processo de atendimento;
-- credibilidade e prova social;
-- economia e retorno sobre investimento;
-- atendimento consultivo;
-- FAQ;
-- CTA final;
-- formulário de geração de leads.
-
-O WhatsApp continuará sendo um canal importante de conversão.
+A captação persistida e integrações comerciais podem ser introduzidas quando houver definição de destino, tratamento dos dados e requisitos de negócio. Não há banco de dados, autenticação ou CMS nesta etapa.
 
 ## 5. Visão futura
 

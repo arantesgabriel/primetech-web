@@ -39,11 +39,11 @@ Base pronta para primeira página
 
 ## Fase 1 — Página inicial / "Em breve"
 
-**Próxima fase.**
+**Status:** página temporária substituída pela landing page. Publicação e validação do domínio permanecem externas à implementação.
 
 Objetivo:
 
-Colocar `primetech.com.br` no ar rapidamente com uma presença digital mínima, responsiva e coerente com a marca.
+Colocar `primetechfotovoltaica.com.br` no ar rapidamente com uma presença digital mínima, responsiva e coerente com a marca.
 
 Escopo:
 
@@ -78,7 +78,7 @@ Não fazem parte desta fase:
 Resultado esperado:
 
 ```text
-primetech.com.br
+primetechfotovoltaica.com.br
       ↓
 Página institucional simples
       ↓
@@ -88,6 +88,8 @@ WhatsApp
 ---
 
 ## Fase 2 — Landing page institucional
+
+**Status:** implementada no projeto; publicação pendente.
 
 Objetivo:
 
@@ -107,18 +109,16 @@ Seções previstas:
 
 - header;
 - hero;
-- diferenciais;
-- benefícios;
 - segmentos atendidos;
 - processo de atendimento;
-- economia / retorno;
-- prova social;
-- depoimentos;
+- explorador conceitual de tecnologias;
+- Simulador Prime progressivo com premissas explícitas, intervalos e gráfico SVG;
+- história humana com espaço preparado para o vídeo do CEO;
 - FAQ;
 - CTA final;
 - footer.
 
-Nesta fase, a landing page ainda pode funcionar sem banco de dados se não houver necessidade de persistência.
+O simulador ilustrativo já está implementado; integrações com tarifas e irradiação reais permanecem futuras. O vídeo real do CEO, sua identificação e projetos autorizados permanecem pendentes. Não há cases ou depoimentos fictícios. Nesta fase, a landing page funciona sem banco de dados; o contato é concluído no WhatsApp.
 
 Resultado esperado:
 
@@ -225,7 +225,7 @@ Expandir o site para uma plataforma de apoio ao relacionamento entre Primetech e
 
 Possíveis funcionalidades:
 
-- simuladores;
+- evolução dos simuladores com tarifas, distribuidoras e irradiação verificadas;
 - propostas;
 - acompanhamento de projetos;
 - documentos;
@@ -265,9 +265,9 @@ A regra permanece:
 
 ```text
 [CONCLUÍDA]    Fase 0 — Bootstrap
-[PRÓXIMA]      Fase 1 — Página "Em breve"
-[FUTURA]       Fase 2 — Landing page
-[FUTURA]       Fase 3 — Leads
+[SUBSTITUÍDA]  Fase 1 — Página "Em breve"
+[IMPLEMENTADA] Fase 2 — Landing page
+[PRÓXIMA]      Fase 3 — Leads
 [FUTURA]       Fase 4 — Conteúdo e aquisição
 [FUTURA]       Fase 5 — Área autenticada
 [FUTURA]       Fase 6 — Funcionalidades de negócio
