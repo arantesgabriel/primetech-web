@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 100" role="img" aria-label="PRIMETECH">
+  <title>PRIMETECH</title>
+  <g fill="none" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- P -->
+    <path d="M5 90V10H38C53 10 62 19 62 35S53 60 38 60H5"/>
+    <!-- R -->
+    <path d="M85 90V10H118C133 10 142 19 142 35S133 60 118 60H85"/>
+    <path d="M117 60L143 90"/>
+    <!-- I -->
+    <path d="M162 10H218M190 10V90M162 90H218"/>
+    <!-- M -->
+    <path d="M240 90L253 10L274 90L295 10L309 90"/>
+    <!-- E -->
+    <path d="M390 10H330V90H390M330 50H382"/>
+    <!-- T -->
+    <path d="M410 10H472M441 10V90"/>
+    <!-- E -->
+    <path d="M550 10H490V90H550M490 50H542"/>
+    <!-- C -->
+    <path d="M634 25C626 15 615 10 602 10C581 10 568 27 568 50C568 73 581 90 602 90C615 90 626 85 635 75"/>
+    <!-- H -->
+    <path d="M657 10V90M717 10V90M657 50H717"/>
+  </g>
+</svg>

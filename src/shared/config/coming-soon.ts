@@ -1,4 +1,4 @@
 export const comingSoonContent = {
   headline: "Estamos construindo algo novo",
-  whatsappCtaLabel: "Falar no WhatsApp",
+  whatsappCtaLabel: "Falar com um especialista",
 } as const;

@@ -1,8 +1,8 @@
 export const brand = {
   name: "Primetech",
-  siteUrl: "https://primetech.com.br",
-  seoTitle: "Primetech | Energia Fotovoltaica",
+  siteUrl: "https://primetechfotovoltaica.com.br",
+  seoTitle: "Primetech | Energia solar pensada para você",
   seoDescription:
-    "A Primetech oferece soluções em energia fotovoltaica. Uma nova experiência digital está chegando.",
+    "Energia solar para residências, propriedades rurais e empresas. Consultoria especializada, atendimento humano e transparência em cada escolha. Solicite sua análise.",
   logoPath: "/brand/primetech-logo-white.png",
 } as const;

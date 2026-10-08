@@ -1,0 +1,43 @@
+export const segments = [
+  {
+    id: "residential",
+    label: "Residencial",
+    short: "Casa",
+    description: "Um projeto para o consumo e a rotina da sua casa.",
+    detail: "Rotina da casa · espaço disponível · consumo",
+    image: "/images/landing/segment-residential.webp",
+    heroImage: "/images/landing/hero-residential-hillside.webp",
+    imagePosition: "50% 55%",
+    heroImagePosition: "68% 62%",
+    heroImagePositionMobile: "68% 58%",
+    alt: "Casa suburbana com painéis solares no telhado",
+  },
+  {
+    id: "rural",
+    label: "Rural",
+    short: "Campo",
+    description: "Energia dimensionada para o ritmo da sua produção.",
+    detail: "Perfil da produção · demanda · condições do local",
+    image: "/images/landing/segment-rural.webp",
+    heroImage: "/images/landing/hero-rural.webp",
+    imagePosition: "50% 60%",
+    heroImagePosition: "52% 50%",
+    heroImagePositionMobile: "52% 50%",
+    alt: "Fazenda solar em paisagem rural ao pôr do sol",
+  },
+  {
+    id: "commercial",
+    label: "Comercial",
+    short: "Empresa",
+    description: "Geração alinhada aos horários do seu negócio.",
+    detail: "Horários de operação · consumo · espaço",
+    image: "/images/landing/segment-industrial.webp",
+    heroImage: "/images/landing/segment-industrial.webp",
+    imagePosition: "50% 50%",
+    heroImagePosition: "50% 50%",
+    heroImagePositionMobile: "50% 50%",
+    alt: "Edifício moderno com painéis solares no telhado",
+  },
+] as const;
+
+export type { ProjectType } from "@/modules/solar-simulator/domain/simulation.types";

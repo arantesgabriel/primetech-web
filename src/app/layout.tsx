@@ -1,6 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import { brand } from "@/shared/config/brand";
+import localFont from "next/font/local";
 import "./globals.css";
+
+const manrope = localFont({
+  src: "../assets/fonts/manrope-variable.ttf",
+  variable: "--font-manrope",
+  display: "swap",
+  weight: "200 800",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(brand.siteUrl),
@@ -18,10 +26,12 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: brand.seoTitle,
     description: brand.seoDescription,
+    images: ["/opengraph-image"],
   },
+  icons: { icon: "/icon.png" },
   robots: {
     index: true,
     follow: true,
@@ -38,7 +48,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="pt-BR">
-      <body>{children}</body>
+      <body className={manrope.variable}>{children}</body>
     </html>
   );
 }
