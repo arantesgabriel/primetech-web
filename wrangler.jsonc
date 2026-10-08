@@ -4,6 +4,16 @@
   "name": "primetech-web",
   "compatibility_date": "2026-08-11",
   "compatibility_flags": ["nodejs_compat"],
+  "routes": [
+    {
+      "pattern": "primetechfotovoltaica.com.br",
+      "custom_domain": true,
+    },
+    {
+      "pattern": "www.primetechfotovoltaica.com.br",
+      "custom_domain": true,
+    },
+  ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS",
